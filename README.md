@@ -1,4 +1,4 @@
-# caicos_inference
+# caicos_inference (Arquivado pois não possuo mais a placa. Aceito doações para continuar com o projeto.)
 
 Projeto experimental para juntar referências de inferência local em GPUs AMD antigas, com foco em OpenCL, forks de `llama.cpp` e alternativas leves para modelos quantizados.
 
